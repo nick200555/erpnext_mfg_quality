@@ -1,0 +1,1 @@
+recursive-include erpnext_mfg_quality *.json *.js *.css *.html *.py
